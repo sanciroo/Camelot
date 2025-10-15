@@ -33,7 +33,7 @@ const router = createBrowserRouter([
 ])
 
 ReactDOM
-    .createRoot(document.getElementById('root'))
+    .createRoot(document.getElementById('root'))//Hola
     .render(
         <React.StrictMode>
             <ChakraProvider>
